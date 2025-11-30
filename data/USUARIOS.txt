@@ -1,0 +1,7 @@
+3,Parra,naky,sansmanmon,ADMIN
+12,roberto,muss,123,GENERAL
+1,alexi,copa,america,ADMIN
+14,gato,flaite,123,ADMIN
+16,Javier,Notos,saturno,ADMIN
+17,Giorgio,Giors,admin,ADMIN
+18,Francisco,pancho,123,ADMIN

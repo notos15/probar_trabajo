@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/.env">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/.env" />
+              <option name="originalContent" value="USERS_FILE =../data/USUARIOS.txt&#10;PROFILES_FILE =../data/PERFILES.txt&#10;BOOKS_PATH =../data/libros/&#10;ADMIN_SYS =../administrar_usuarios/build/admin_usuarios&#10;MULTI_M = ../prog_extra/multi&#10;CREATE_INDEX =../indice_invertido/build/crear_indice&#10;INDICE-INVET-PARALELO =../indice_invertido_paralelo/build/indice_invertido_paralelo&#10;" />
+              <option name="updatedContent" value="USERS_FILE =../data/USUARIOS.txt&#10;PROFILES_FILE =../data/PERFILES.txt&#10;BOOKS_PATH =../data/libros/&#10;ADMIN_SYS =../administrar_usuarios/build/admin_usuarios&#10;MULTI_M = ../prog_extra/multi&#10;CREATE_INDEX =../indice_invertido/build/crear_indice&#10;INDICE-INVET-PARALELO =../indice_invertido_paralelo/build/indice_invertido_paralelo" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
